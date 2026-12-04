@@ -70,16 +70,16 @@ These filters allow users to explore sales and profitability across different bu
 
 ## Dashboard Preview
 
-![Global Superstore Sales and Profitability Dashboard](Global-Superstore-Dashboard.png)
+## Dashboard Preview
+
+![Global Superstore Dashboard](Global-Superstore-Dashboard.png)
 
 ## Project Files
 
-| File | Description |
-|---|---|
-| Global-Superstore-Sales-Analysis.xlsx | Completed Excel workbook containing the analysis and interactive dashboard |
-| Global-Superstore-Dashboard.png | Dashboard screenshot and visual preview |
-| Global-Superstore-Dashboard.pdf | PDF version of the completed dashboard |
-| Global-Superstore-Insights-Recommendations.png | This section summarises the major findings from the Global Superstore analysis and presents actionable recommendations to improve sales performance, profitability, shipping efficiency and business growth |
+- [Download Excel Workbook](Global-Superstore-Sales-Analysis.xlsx)
+- [View or Download Dashboard PDF](Global-Superstore-Dashboard.pdf)
+- [View Dashboard Screenshot](Global-Superstore-Dashboard.png)
+- [View Insights & Recommendations Infographic](Global-Superstore-Insights-Recommendations.png)
 
 ## How to Use This Project
 
